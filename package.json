@@ -22,7 +22,7 @@
     "url": "https://github.com/dray-supadev/easypanel-mcp"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1"
+    "@modelcontextprotocol/sdk": "^1.32.0"
   },
   "devDependencies": {
     "typescript": "^5.7.0",
